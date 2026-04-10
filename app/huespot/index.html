@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hue Spot</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #0e1116;
+            --panel: #171c24;
+            --text: #eef2f7;
+            --muted: #a7b1c2;
+            --accent: #9ee37d;
+            --line: rgba(255,255,255,0.08);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background:
+                radial-gradient(circle at top, rgba(158, 227, 125, 0.15), transparent 32%),
+                linear-gradient(180deg, #0b0e13 0%, var(--bg) 100%);
+            color: var(--text);
+        }
+
+        .wrap {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 20px 80px;
+        }
+
+        .card {
+            background: rgba(23, 28, 36, 0.88);
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            padding: 28px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 18px 40px rgba(0,0,0,0.28);
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 42px;
+            line-height: 1;
+        }
+
+        h2 {
+            margin: 28px 0 10px;
+            font-size: 20px;
+        }
+
+        p, li {
+            color: var(--muted);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .links {
+            display: grid;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        a.tile {
+            display: block;
+            padding: 16px 18px;
+            border-radius: 16px;
+            border: 1px solid var(--line);
+            background: rgba(255,255,255,0.03);
+            color: var(--text);
+            text-decoration: none;
+            transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+        }
+
+        a.tile:hover {
+            transform: translateY(-1px);
+            border-color: rgba(158, 227, 125, 0.5);
+            background: rgba(255,255,255,0.06);
+        }
+
+        .label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .small {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .accent {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <main class="wrap">
+        <section class="card">
+            <h1>Hue Spot</h1>
+            <p>Hue Spot is a minimalist color puzzle game. Find the one tile that looks slightly different before the grid grows and the color gap gets tighter.</p>
+
+            <div class="links">
+                <a class="tile" href="support.html">
+                    <span class="label">Support</span>
+                    <span class="small">Help, contact details, and basic app information.</span>
+                </a>
+                <a class="tile" href="privacy.html">
+                    <span class="label">Privacy Policy</span>
+                    <span class="small">How Hue Spot handles data and what it does not collect.</span>
+                </a>
+            </div>
+
+            <h2>App Links</h2>
+            <p>Use these pages for your App Store Connect fields:</p>
+            <ul>
+                <li><span class="accent">Support URL</span>: link to <code>support.html</code></li>
+                <li><span class="accent">Privacy Policy URL</span>: link to <code>privacy.html</code></li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

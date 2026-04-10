@@ -1,0 +1,16 @@
+title: "Maojui"
+description: "Personal site"
+lang: "zh-TW"
+
+# If this is a project page, set baseurl to "/<repo>".
+# For user/org pages (username.github.io), keep it "".
+baseurl: ""
+url: ""
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - .DS_Store
+  - README.md
+
